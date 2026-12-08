@@ -6,4 +6,4 @@ http.createServer((req, res) => {
   const f = path.join(root, p);
   if (!f.startsWith(root)) { res.writeHead(403); return res.end(); }
   fs.readFile(f, (e, d) => { if (e) { res.writeHead(404); return res.end('404'); } res.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream', 'Cache-Control': 'no-store' }); res.end(d); });
-}).listen(5173, () => console.log('http://localhost:5173'));
+}).listen(+process.env.PORT || 5173, () => console.log('http://localhost:' + (+process.env.PORT || 5173)));

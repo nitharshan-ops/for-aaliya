@@ -94,7 +94,7 @@ export function createGift(app) {
       .to(gift.rotation, { z: 0, duration: 0.1 })
       .to(gift.scale, { x: 1.06, y: 0.9, z: 1.06, duration: 0.18, ease: 'power2.in' })
       .to(gift.scale, { x: 1, y: 1, z: 1, duration: 0.5, ease: 'elastic.out(1.2,0.4)' })
-      .add(() => { audio.boom(0.3); audio.sparkle(); }, '<')
+      .add(() => { audio.reveal(); }, '<')
       .to(lid.position, { y: 7.5, x: 2.4, z: -1.5, duration: 1.4, ease: 'power2.out' }, '<')
       .to(lid.rotation, { x: -1.3, z: 0.8, y: 1.2, duration: 1.4, ease: 'power2.out' }, '<')
       .to(beamMat.uniforms.uO, { value: 1, duration: 0.8 }, '<')

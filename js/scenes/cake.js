@@ -165,7 +165,7 @@ export function createCake(app) {
     if (ok) $('btn-mic').hidden = true;
   };
   $('btn-blow').onclick = () => {
-    audio.audioCtx(); audio.whoosh(0.2);
+    audio.audioCtx();
     st.force = true;
     gsap.to(st, { gust: 1, duration: 0.25, onComplete: () => gsap.to(st, { gust: 0, duration: 1.2, delay: 0.9 }) });
   };
@@ -247,7 +247,7 @@ export function createCake(app) {
       if (st.wind > 0.2) st.blowTime += dt;
       // a long, steady blow (or the tap button) always finishes the job
       if ((st.blowTime > 2.4 || (st.force && st.gust < 0.05 && st.blowTime > 0.6)) && alive > 0) {
-        const f = flames.find((f) => f.alive); f.alive = false; f.outer.visible = f.inner.visible = false; puff(f); alive--;
+        const f = flames.find((f) => f.alive); f.alive = false; f.outer.visible = f.inner.visible = false; puff(f); audio.puff(); alive--;
       }
       if (!st.done) {
         flameLight.intensity = 5 * (alive / flames.length) * (0.92 + Math.sin(t * 17) * 0.05 + Math.random() * 0.06);

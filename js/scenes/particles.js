@@ -121,7 +121,7 @@ export function createParticles(app) {
     const k = (shapeIdx + 1) % shapes.length;
     if (k === 0) cycles++;
     applyShape(k);
-    audio.sparkle(); audio.whoosh(0.06);
+    audio.sparkle();
     if (k === 2 && cycles === 0) setTimeout(() => {
       const b = document.getElementById('pt-next');
       if (b.hidden) { b.hidden = false; app.gsap.from(b, { opacity: 0, y: 20, duration: 0.8 }); }
