@@ -27,9 +27,7 @@ export function initUI(app, CHAPTERS) {
       { opacity: 1, y: 0, rotateX: 0, filter: 'blur(0px)', stagger: 0.035, duration: 1, ease: 'power3.out', delay });
   }
 
-  /* ---- sound + menu ---- */
-  const sb = $('#btn-sound');
-  sb.onclick = () => { audio.audioCtx(); audio.setMuted(!audio.isMuted()); sb.classList.toggle('off', audio.isMuted()); };
+  /* ---- menu ---- */
   const drawer = $('#drawer'), menu = $('#btn-menu');
   const list = $('#drawer-list');
   Object.entries(CHAPTERS).forEach(([id, ch]) => {

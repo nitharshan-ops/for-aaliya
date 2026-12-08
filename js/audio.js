@@ -1,7 +1,7 @@
 // Sound design, all synthesized (no audio files needed).
 // Everything runs through a soft room reverb and a limiter so nothing is harsh or clips.
 let ctx = null, master = null, dry = null, wet = null, noiseBuf = null, musicEl = null;
-let muted = false;
+let muted = true; // site is sound-free: every effect returns early. Set to false to bring sounds back.
 const VOL = 1.0;
 
 // Notes of a major pentatonic scale (always sounds sweet, never clashes).
@@ -187,6 +187,7 @@ export function reveal() {
 }
 
 export function startMusic(src) {
+  if (muted) return;
   if (!src || musicEl) return;
   musicEl = new Audio(src);
   musicEl.loop = true; musicEl.volume = 0; musicEl.muted = muted;
