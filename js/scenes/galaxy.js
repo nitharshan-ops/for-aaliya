@@ -88,8 +88,8 @@ export function createGalaxy(app) {
   function showCard(i) {
     open = i;
     const m = mems[i], card = $('mem-card'), ph = $('mem-photo');
-    if (m.photo) { ph.className = 'mem-photo'; ph.style.backgroundImage = `url("${m.photo}")`; ph.textContent = ''; }
-    else { ph.className = 'mem-photo placeholder'; ph.style.backgroundImage = ''; ph.textContent = 'photo goes here'; }
+    // Memory cards are text-only: the photo box stays hidden.
+    ph.hidden = true;
     $('mem-date').textContent = m.date || '';
     $('mem-title').textContent = m.title || '';
     $('mem-text').textContent = m.text || '';

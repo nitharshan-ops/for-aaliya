@@ -35,10 +35,10 @@ export const CONTENT = {
   ],
 
   cake: {
-    wishTitle: 'Make a wish, Aaliya',
+    wishTitle: 'Make a wish oiiii',
     wishSub: 'Then blow out the candles. Really, blow into your phone.',
     doneTitle: 'Happy Birthday!',
-    doneSub: 'I hope every single wish comes true.',
+    doneSub: 'I hope every single wish of yours comes true.',
   },
 
   // Each memory becomes a glowing star in the galaxy. Add as many as you like.
@@ -48,9 +48,8 @@ export const CONTENT = {
       title: 'An Unexpected Beginning, A Meaningful Connection',
       date: 'Where it all began',
       text: "It all began with a wedding invitation a little website you created, something I happened to come across and became curious about. What started as a question about a project slowly became conversations, laughter, little jokes, and a connection I never saw coming. It's fascinating how life introduces certain people through the most ordinary circumstances. Sometimes, all it takes is one question, one message, or one simple inquiry to open the door to a collection of memories you'll always want to keep.",
-      photo: null,
     },
-    { title: 'The Conversations That Belonged to Midnight', date: 'Special Nights', text: "Somewhere between midnight and sunrise, we had our own little world. We would talk endlessly, blabber, and let our thoughts wander without a filter, as if the night had quietly taken away our ability to keep secrets. And then morning would arrive, bringing with it a strange little agreement neither of us remembered half the things we said. Perhaps that was the magic of our midnight calls. We just needed each other on the other end of the call.", photo: null },
+    { title: 'The Conversations That Belonged to Midnight', date: 'Special Nights', text: "Somewhere between midnight and sunrise, we had our own little world. We would talk endlessly, blabber, and let our thoughts wander without a filter, as if the night had quietly taken away our ability to keep secrets. And then morning would arrive, bringing with it a strange little agreement neither of us remembered half the things we said. Perhaps that was the magic of our midnight calls. We just needed each other on the other end of the call." },
     { title: 'Yakkooow x Thambi',  text: "It started with two simple words, Akka and Thambi. She became my Akka, and I became her Thambi (a little tradition of our own). Somewhere along the way, those names became more than just the way we addressed each other. They became our language of affection, endless teasing, silly arguments, inside jokes, and countless moments of laughter. Funny how two little words can make two people feel so close.", photo: null },
     { title: 'Two Perspectives, One Beautiful Frame', text: "Perhaps it wasn't just a coincidence that two people who see the world through a camera lens found their way into each other's lives. Two photographic minds, each with a different perspective, yet sharing the same appreciation for the little details others often overlook. While the world sees moments passing by, we find beauty in freezing them. We notice the light, chase the perfect frame, and turn ordinary seconds into something worth remembering.", photo: null },
   ],
@@ -60,9 +59,9 @@ export const CONTENT = {
     { src: 'assets/photos/KAZ_8634.jpg', caption: 'Our first picture together!♡' },
     { src: "assets/photos/2.jpeg", caption: 'The picture I love till date' },
     { src: "assets/photos/3.jpeg", caption: 'Aiyooo azhaguuuuuuu' },
-    { src: null, caption: 'my favourite' },
-    { src: null, caption: 'golden hour' },
-    { src: null, caption: 'remember this?' },
+    { src: 'assets/photos/hand.jpeg', caption: 'Kaiiiiiiiiiiiiiiiiiii' },
+    { src: 'assets/photos/Machakanni.jpeg', caption: 'My Machakanniiiiii' },
+    { src: 'assets/photos/eyes.jpeg', caption: 'Andha kanna paathaaka, Love-uh thaana varaadha?' },
     { src: null, caption: 'caption here' },
     { src: null, caption: 'caption here' },
   ],
@@ -80,7 +79,7 @@ export const CONTENT = {
 
   // The letter, typed out after the gift opens. Each string is a paragraph.
   letter: {
-    greeting: 'Dear Aaliya,',
+    greeting: 'Dear Aaliya (Yakkowww),',
     body: [
       "I honestly don't know where to begin, because some people come into our lives so unexpectedly that we never really realise how important they are becoming until we look back at all the little moments we've shared.",
       "I don't know whether it was fate, coincidence, or simply one of those beautiful little surprises life has hidden somewhere along the way. But I'm genuinely glad our paths crossed.",
@@ -100,7 +99,7 @@ export const CONTENT = {
   secret: {
     taps: 5,
     title: 'you found it ✦',
-    message: 'Put your secret words here. The ones only you two understand.',
+    message: ' Lubb you soooo muchhh oiiii.',
   },
 
   // Optional: your own made-up words. They float softly across the last screen.
