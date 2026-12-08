@@ -57,9 +57,9 @@ export const CONTENT = {
 
   // Polaroids in the 3D photo spiral. src: 'assets/photos/1.jpg' or null for a placeholder.
   photos: [
-    { src: 'assets/photos/KAZ_8634.jpg', caption: 'this one ♡' },
-    { src: null, caption: 'that day' },
-    { src: null, caption: 'us, probably laughing' },
+    { src: 'assets/photos/KAZ_8634.jpg', caption: 'Our first picture together!♡' },
+    { src: "assets/photos/2.jpeg", caption: 'The picture I love till date' },
+    { src: "assets/photos/3.jpeg", caption: 'Aiyooo azhaguuuuuuu' },
     { src: null, caption: 'my favourite' },
     { src: null, caption: 'golden hour' },
     { src: null, caption: 'remember this?' },

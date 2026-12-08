@@ -47,8 +47,10 @@ export function createGallery(app) {
     // soft inner shadow on the print
     const sh = g.createLinearGradient(0, y, 0, y + 30); sh.addColorStop(0, 'rgba(0,0,0,0.12)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
     g.fillStyle = sh; g.fillRect(x, y, s, 30);
-    g.fillStyle = '#3b2440'; g.font = "600 46px 'Caveat', cursive"; g.textAlign = 'center';
-    g.fillText(caption || '', W / 2, H - 42);
+    g.fillStyle = '#3b2440'; g.textAlign = 'center';
+    let fs = 46;
+    do { g.font = `600 ${fs}px 'Caveat', cursive`; fs -= 2; } while (fs > 26 && g.measureText(caption || '').width > W - 48);
+    g.fillText(caption || '', W / 2, H - 42, W - 40);
   }
 
   const backMat = new THREE.MeshBasicMaterial({ color: '#8d7f9c', toneMapped: false });
