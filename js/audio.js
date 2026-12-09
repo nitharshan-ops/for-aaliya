@@ -186,15 +186,33 @@ export function reveal() {
   [5, 6, 7, 8, 9, 10].forEach((k, i) => bell(PENTA[k], t + 0.35 + i * 0.09, { dur: 1.8, vol: 0.05, reverb: 0.7, pan: (i - 2.5) * 0.2 }));
 }
 
+// Background song. Independent of the (muted) sound effects.
+// Browsers only allow audio after a tap, so if autoplay is blocked we start on the first tap/key.
+// It loops forever and pauses while the tab is hidden (phone locked / switched apps).
+const MUSIC_VOL = 0.8;
+let musicPlaying = false, musicFade = null;
+function fadeTo(target, step = 0.04) {
+  clearInterval(musicFade);
+  musicFade = setInterval(() => {
+    const v = musicEl.volume + (target > musicEl.volume ? step : -step);
+    musicEl.volume = Math.max(0, Math.min(1, target > musicEl.volume ? Math.min(target, v) : Math.max(target, v)));
+    if (Math.abs(musicEl.volume - target) < 0.001) clearInterval(musicFade);
+  }, 100);
+}
+function tryPlay() {
+  if (!musicEl || musicPlaying || document.hidden) return;
+  musicEl.play().then(() => { musicPlaying = true; fadeTo(MUSIC_VOL); }).catch(() => {});
+}
 export function startMusic(src) {
-  if (muted) return;
   if (!src || musicEl) return;
   musicEl = new Audio(src);
-  musicEl.loop = true; musicEl.volume = 0; musicEl.muted = muted;
-  musicEl.play().then(() => {
-    const fade = setInterval(() => {
-      musicEl.volume = Math.min(0.7, musicEl.volume + 0.03);
-      if (musicEl.volume >= 0.7) clearInterval(fade);
-    }, 120);
-  }).catch(() => {});
+  musicEl.loop = true; musicEl.preload = "auto"; musicEl.volume = 0;
+  musicEl.addEventListener("ended", () => { musicEl.currentTime = 0; musicEl.play().catch(() => {}); });
+  const onGesture = () => { tryPlay(); if (musicPlaying) ["pointerdown", "keydown", "touchend"].forEach((e) => window.removeEventListener(e, onGesture, true)); };
+  ["pointerdown", "keydown", "touchend"].forEach((e) => window.addEventListener(e, onGesture, true));
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { if (musicPlaying) { musicEl.pause(); musicPlaying = false; } }
+    else tryPlay();
+  });
+  tryPlay();
 }

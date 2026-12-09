@@ -16,8 +16,8 @@ export const CONTENT = {
   theme: 'twilight',
 
   // Music: put an mp3 in an "assets" folder and write its path here, e.g. 'assets/song.mp3'.
-  // Leave as null for no music (soft sound effects still play).
-  music: null,
+  // It starts as soon as the site unlocks (or on her first tap, if the browser blocks autoplay) and loops.
+  music: 'assets/music/aeroplane.mp3',
 
   invitation: {
     kicker: 'You are cordially invited',

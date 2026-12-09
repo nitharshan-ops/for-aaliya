@@ -193,5 +193,5 @@ onResize();
   const loader = document.getElementById('loader');
   gsap.to(loader, { opacity: 0, duration: 0.6, onComplete: () => loader.remove() });
   if (!unlocked && !preview) go('lock');
-  else go(start && CHAPTERS[start] ? start : 'invite');
+  else { audio.startMusic(CONTENT.music); go(start && CHAPTERS[start] ? start : 'invite'); }
 })();

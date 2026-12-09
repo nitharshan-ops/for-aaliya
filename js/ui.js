@@ -62,7 +62,7 @@ export function initUI(app, CHAPTERS) {
       if (b.hidden) { b.hidden = false; gsap.from(b, { opacity: 0, scale: 0.8, duration: 0.8, ease: 'back.out(2)' }); audio.sparkle(); }
     }
   }
-  $('#lock-open').onclick = () => { audio.audioCtx(); app.go('invite'); };
+  $('#lock-open').onclick = () => { audio.audioCtx(); audio.startMusic(C.music); app.go('invite'); };
 
   /* ---- envelope ---- */
   let opened = false;
