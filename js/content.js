@@ -62,8 +62,8 @@ export const CONTENT = {
     { src: 'assets/photos/hand.jpeg', caption: 'Kaiiiiiiiiiiiiiiiiiii' },
     { src: 'assets/photos/Machakanni.jpeg', caption: 'My Machakanniiiiii' },
     { src: 'assets/photos/eyes.jpeg', caption: 'Andha kanna paathaaka, Love-uh thaana varaadha?' },
-    { src: null, caption: 'caption here' },
-    { src: null, caption: 'caption here' },
+    { src: 'assets/photos/fav.jpeg', caption: 'That dayy!!!' },
+    { src: 'assets/photos/ahem.jpeg', caption: 'Ahemmmmm' },
   ],
 
   reasonsTitle: 'Things I adore about you',
@@ -99,7 +99,7 @@ export const CONTENT = {
   secret: {
     taps: 5,
     title: 'you found it ✦',
-    message: ' Lubb you soooo muchhh oiiii.',
+    message: ' Lubbbb you soooo muchhh oiiii.',
   },
 
   // Optional: your own made-up words. They float softly across the last screen.
